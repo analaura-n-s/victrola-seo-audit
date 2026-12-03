@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Search Sessions: an independent SEO audit of victrola.com</title>
+<meta name="description" content="Where victrola.com wins on Google, where it goes quiet, and a 90-day organic search plan. An independent portfolio project built with public data.">
+<meta property="og:title" content="The Search Sessions: an independent SEO audit of victrola.com">
+<meta property="og:description" content="Where victrola.com wins on Google, where it goes quiet, and a 90-day plan to turn the volume up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Bungee&family=Bungee+Shade&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body>
+
+<a class="skip" href="#a1">Skip to the findings</a>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <svg class="squiggle" viewBox="0 0 400 60" aria-hidden="true"><path d="M5 30 Q 30 5 55 30 T 105 30 T 155 30 T 205 30 T 255 30 T 305 30 T 355 30 T 395 30" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/></svg>
+  <div class="hero-copy">
+    <p class="byline">An independent SEO audit of victrola.com by <span class="you">Ana Laura Nascimento</span></p>
+    <h1 class="hero-title"><span>The</span> <span>Search</span> <span>Sessions</span></h1>
+    <p class="hero-sub">Where Victrola wins on Google, where it goes quiet, and a 90-day plan to turn the volume up.</p>
+    <div class="hero-actions">
+      <a class="btn btn-sun" href="#a1">Drop the needle</a>
+      <button class="btn btn-ghost" id="playToggle" type="button" aria-pressed="true">Stop the record</button>
+    </div>
+  </div>
+
+  <div class="deck" aria-hidden="true">
+    <div class="plinth">
+      <div class="platter">
+        <div class="record spin" id="heroRecord">
+          <div class="label">
+            <span class="label-top">The Search Sessions</span>
+            <span class="label-mid">Side A</span>
+            <span class="label-bot">33⅓ RPM</span>
+          </div>
+        </div>
+      </div>
+      <svg class="tonearm" id="tonearm" viewBox="0 0 100 220" preserveAspectRatio="none">
+        <path d="M80 20 L72 150 Q70 175 47 193" fill="none" stroke="#E8E2EE" stroke-width="5" stroke-linecap="round"/>
+        <rect x="34" y="186" width="22" height="13" rx="3" fill="#FFC629" transform="rotate(-38 45 192)"/>
+        <circle cx="80" cy="20" r="13" fill="#FFD1DC"/>
+        <circle cx="80" cy="20" r="5" fill="#14195C"/>
+        <rect x="74" y="0" width="12" height="9" rx="2" fill="#FFD1DC"/>
+      </svg>
+      <div class="knob k1"></div><div class="knob k2"></div>
+      <div class="led"></div>
+    </div>
+  </div>
+
+  <nav class="tracklist" aria-label="Tracklist">
+    <div class="side">
+      <h2>Side A <small>What’s broken</small></h2>
+      <ol>
+        <li><a href="#a1"><b>A1</b> The headline</a></li>
+        <li><a href="#a2"><b>A2</b> Who’s playing</a></li>
+        <li><a href="#a3"><b>A3</b> Skips and scratches</a></li>
+        <li><a href="#a4"><b>A4</b> Liner notes</a></li>
+        <li><a href="#a5"><b>A5</b> The crowd</a></li>
+      </ol>
+    </div>
+    <div class="side">
+      <h2>Side B <small>The plan</small></h2>
+      <ol>
+        <li><a href="#b1"><b>B1</b> The remix</a></li>
+        <li><a href="#b2"><b>B2</b> The EQ</a></li>
+        <li><a href="#b3"><b>B3</b> Patch bay</a></li>
+        <li><a href="#b4"><b>B4</b> Winter mixtape</a></li>
+        <li><a href="#b5"><b>B5</b> Encore</a></li>
+      </ol>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ A1 HEADLINE ============ -->
+<section class="sec pink" id="a1" data-track="A1 The headline">
+  <div class="wrap">
+    <p class="track">A1</p>
+    <h2 class="big">Victrola shows up when people know what they want. It goes quiet while they’re still deciding.</h2>
+    <p class="intro">I checked 13 searches that come right before someone buys a record player. Victrola owns the broad ones and is missing from most of the questions shoppers ask first.</p>
+    <ul class="stickers">
+      <li class="sticker s-tomato"><strong>8 of 13</strong><span>buying searches with no Victrola page in the top results</span></li>
+      <li class="sticker s-sun"><strong>6</strong><span>category pages missing a meta description or an H1</span></li>
+      <li class="sticker s-cobalt"><strong>12 of 13</strong><span>searches where Reddit ranks instead</span></li>
+      <li class="sticker s-mint"><strong>Failed</strong><span>Core Web Vitals on mobile for the homepage</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ A2 WALL ============ -->
+<section class="sec cobalt" id="a2" data-track="A2 Who’s playing">
+  <div class="wrap">
+    <p class="track">A2</p>
+    <h2 class="big">Who’s playing on Google</h2>
+    <p class="intro">Each sleeve is a search. Hover to slide the record out, and click to flip the sleeve and see who ranks instead.</p>
+    <div class="filters" role="group" aria-label="Filter searches">
+      <button type="button" class="chip on" data-filter="all" aria-pressed="true">All 13</button>
+      <button type="button" class="chip" data-filter="miss" aria-pressed="false">Victrola missing</button>
+      <button type="button" class="chip" data-filter="win" aria-pressed="false">Victrola ranking</button>
+    </div>
+    <ul class="wall" id="wall"></ul>
+    <p class="fine">Google, United States, checked November 24, 2026. Results are personalized and change daily.</p>
+  </div>
+</section>
+
+<!-- ============ A3 SCRATCHES ============ -->
+<section class="sec pink" id="a3" data-track="A3 Skips and scratches">
+  <div class="wrap">
+    <p class="track">A3</p>
+    <h2 class="big">Skips and scratches on the category pages</h2>
+    <p class="intro">Collection pages are the ones that should rank for products, and six problems keep them from playing clean. Hover a groove or pick a problem from the list.</p>
+    <div class="scratch-grid">
+      <div class="big-vinyl-wrap">
+        <svg class="big-vinyl" id="grooves" viewBox="0 0 500 500" role="img" aria-label="A record with six highlighted grooves, one per problem"></svg>
+      </div>
+      <div class="scratch-side">
+        <ul class="issue-list" id="issueList"></ul>
+        <div class="issue-detail" id="issueDetail" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ A4 LINER NOTES ============ -->
+<section class="sec sun" id="a4" data-track="A4 Liner notes">
+  <div class="wrap">
+    <p class="track">A4</p>
+    <h2 class="big">The guides already exist. They aren’t built to win.</h2>
+    <div class="liner">
+      <article class="note">
+        <h3>Best Record Players for Beginners</h3>
+        <p>This is the exact question new buyers ask, and Wirecutter and Audio-Technica answer it instead.</p>
+        <ul>
+          <li>The meta description is <mark>459 characters</mark>, and Google shows about 155.</li>
+          <li>The article body has <mark>no H2 subheadings</mark> to break it into scannable parts.</li>
+          <li>There is <mark>no visible publish or update date</mark>, so readers can’t tell if it’s current.</li>
+        </ul>
+      </article>
+      <article class="note">
+        <h3>How to Use a Record Player</h3>
+        <p>People search “how to set up a record player”. The title never says “set up”, and Turntable Lab and Consumer Reports take the results.</p>
+        <ul>
+          <li>Demand peaks <mark>right after the holidays</mark>, when new players come out of the box.</li>
+          <li>A retitle and a refresh are faster than ranking a brand-new page.</li>
+        </ul>
+      </article>
+      <aside class="note note-dark">
+        <p class="note-num">454</p>
+        <p>articles on the blog. In October 2026, most new posts were city guides to record stores. They’re great for the brand, but they don’t answer buying questions.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ A5 THE CROWD ============ -->
+<section class="sec cobalt" id="a5" data-track="A5 The crowd">
+  <div class="wrap">
+    <p class="track">A5</p>
+    <h2 class="big">The crowd is on Reddit, and Google is summarizing it</h2>
+    <div class="meters">
+      <div class="meter">
+        <p class="meter-label">Reddit in the top results</p>
+        <div class="leds" data-on="12" data-total="13" aria-hidden="true"></div>
+        <p class="meter-val">12 of 13 searches</p>
+      </div>
+      <div class="meter">
+        <p class="meter-label">AI Overview shown</p>
+        <div class="leds" data-on="9" data-total="9" aria-hidden="true"></div>
+        <p class="meter-val">9 of 9 searches checked</p>
+      </div>
+    </div>
+    <div class="responses">
+      <div class="resp"><h3>Answer the question first</h3><p>Put short, direct answers and FAQ blocks at the top of guides. That’s the format AI Overviews quote.</p></div>
+      <div class="resp"><h3>Show real experience</h3><p>Add staff picks, setup photos and real customer questions. First-hand detail is why Reddit wins.</p></div>
+      <div class="resp"><h3>Earn the “best of” lists</h3><p>Wirecutter, Louder and Rolling Stone own the comparisons. Digital PR can put Victrola inside them.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FLIP ============ -->
+<section class="flip-sec" id="flip" aria-label="Flip to side B">
+  <div class="flip-record" id="flipRecord" aria-hidden="true">
+    <div class="face front"><div class="label"><span class="label-mid">Side A</span><span class="label-bot">What’s broken</span></div></div>
+    <div class="face back"><div class="label"><span class="label-mid">Side B</span><span class="label-bot">The plan</span></div></div>
+  </div>
+  <p class="flip-text">Flip it over. <span>Side B is the plan.</span></p>
+</section>
+
+<!-- ============ B1 REMIX ============ -->
+<section class="sec pink" id="b1" data-track="B1 The remix">
+  <div class="wrap">
+    <p class="track">B1</p>
+    <h2 class="big">The remix: titles and descriptions</h2>
+    <p class="intro">Pick a page, then slide the crossfader from the original to my rewrite. The preview shows roughly what a Google result would display.</p>
+    <div class="mixer">
+      <div class="pads" role="group" aria-label="Choose a page" id="pads"></div>
+      <div class="screen">
+        <div class="serp" id="serp">
+          <p class="serp-url" id="serpUrl"></p>
+          <div class="serp-stack">
+            <div class="serp-v before" id="vBefore"><p class="serp-title"></p><p class="serp-desc"></p></div>
+            <div class="serp-v after" id="vAfter"><p class="serp-title"></p><p class="serp-desc"></p></div>
+          </div>
+        </div>
+        <div class="counts" id="counts"></div>
+      </div>
+      <div class="fader">
+        <span class="fader-end">Original</span>
+        <input type="range" id="crossfader" min="0" max="100" value="0" aria-label="Crossfade from the original to the rewrite">
+        <span class="fader-end">Rewrite</span>
+      </div>
+      <p class="why" id="why"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ B2 EQ ============ -->
+<section class="sec cobalt" id="b2" data-track="B2 The EQ">
+  <div class="wrap">
+    <p class="track">B2</p>
+    <h2 class="big">The EQ: six keyword clusters</h2>
+    <p class="intro">Each band is a group of related searches, mapped to one page so Victrola’s own pages don’t compete. Bar height is the number of Google autocomplete suggestions I collected for that group. Hover or tap a band.</p>
+    <div class="eq-wrap">
+      <div class="eq" id="eq" role="group" aria-label="Keyword clusters"></div>
+      <div class="eq-detail" id="eqDetail" aria-live="polite"></div>
+    </div>
+    <p class="fine">1,036 unique autocomplete suggestions from 16 seed searches. Search volumes need a paid tool such as Semrush or Ahrefs.</p>
+  </div>
+</section>
+
+<!-- ============ B3 PATCH BAY ============ -->
+<section class="sec pink" id="b3" data-track="B3 Patch bay">
+  <div class="wrap">
+    <p class="track">B3</p>
+    <h2 class="big">Patch bay: connect the guides to what’s for sale</h2>
+    <p class="intro">Internal links tell Google which pages matter and walk readers from learning to buying. Today the cables are mostly unplugged.</p>
+    <div class="switch-row">
+      <span id="lblToday" class="sw-lbl on">Today</span>
+      <button type="button" class="rocker" id="rocker" role="switch" aria-checked="false" aria-label="Show the proposed links"><span></span></button>
+      <span id="lblProp" class="sw-lbl">Proposed</span>
+    </div>
+    <div class="bay" tabindex="0" aria-label="Link diagram, scrolls sideways on small screens">
+      <svg id="patch" viewBox="0 0 1000 520" role="img" aria-label="Diagram of links from blog guides to product and collection pages"></svg>
+    </div>
+    <p class="patch-note" id="patchNote"></p>
+  </div>
+</section>
+
+<!-- ============ B4 MIXTAPE ============ -->
+<section class="sec sun" id="b4" data-track="B4 Winter mixtape">
+  <div class="wrap">
+    <p class="track">B4</p>
+    <h2 class="big">Winter mixtape: the content calendar</h2>
+    <p class="intro">Timed to how people shop: gift guides before the holidays, setup help right after, then the bigger comparisons.</p>
+    <div class="tape-grid">
+      <div class="cassette" aria-hidden="true">
+        <svg viewBox="0 0 400 260">
+          <rect x="6" y="6" width="388" height="248" rx="22" fill="#14195C"/>
+          <rect x="30" y="28" width="340" height="120" rx="10" fill="#FFD1DC"/>
+          <rect x="30" y="28" width="340" height="30" rx="10" fill="#FF5533"/>
+          <text x="200" y="50" text-anchor="middle" font-family="Bungee, sans-serif" font-size="16" fill="#FFD1DC">WINTER MIX</text>
+          <rect x="88" y="72" width="224" height="60" rx="30" fill="#14195C"/>
+          <g class="reel r1"><circle cx="118" cy="102" r="24" fill="#FFF8F0"/><circle cx="118" cy="102" r="7" fill="#14195C"/><path d="M118 80v10M118 114v10M96 102h10M130 102h10" stroke="#14195C" stroke-width="5"/></g>
+          <g class="reel r2"><circle cx="282" cy="102" r="24" fill="#FFF8F0"/><circle cx="282" cy="102" r="7" fill="#14195C"/><path d="M282 80v10M282 114v10M260 102h10M294 102h10" stroke="#14195C" stroke-width="5"/></g>
+          <path d="M90 254 L120 190 H280 L310 254" fill="#2236C4"/>
+          <circle cx="150" cy="222" r="8" fill="#FFC629"/><circle cx="250" cy="222" r="8" fill="#FFC629"/>
+        </svg>
+      </div>
+      <ol class="jcard" id="jcard"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ B5 ENCORE ============ -->
+<section class="sec cobalt" id="b5" data-track="B5 Encore">
+  <div class="wrap">
+    <p class="track">B5</p>
+    <h2 class="big">Encore: the 90-day plan</h2>
+    <div class="singles">
+      <article class="single">
+        <div class="seven" aria-hidden="true"><div class="seven-disc"></div></div>
+        <div class="sleeve-7 c-tomato">
+          <p class="when">Weeks 1–2</p>
+          <h3>Quick fixes</h3>
+          <ul>
+            <li>Meta descriptions and H1s on 6 category pages</li>
+            <li>One title format: “Page | Victrola”</li>
+            <li>Alt text on Record Players images</li>
+          </ul>
+        </div>
+      </article>
+      <article class="single">
+        <div class="seven" aria-hidden="true"><div class="seven-disc"></div></div>
+        <div class="sleeve-7 c-sun">
+          <p class="when">Weeks 3–6</p>
+          <h3>Refresh and connect</h3>
+          <ul>
+            <li>Refresh the beginners guide and retitle the setup guide</li>
+            <li>Plug in the internal links from the patch bay</li>
+            <li>Merge or split Bluetooth vs Wireless</li>
+          </ul>
+        </div>
+      </article>
+      <article class="single">
+        <div class="seven" aria-hidden="true"><div class="seven-disc"></div></div>
+        <div class="sleeve-7 c-pink">
+          <p class="when">Weeks 7–12</p>
+          <h3>Grow</h3>
+          <ul>
+            <li>Publish the winter mixtape</li>
+            <li>FAQ blocks for AI Overviews</li>
+            <li>Digital PR for “best of” lists</li>
+            <li>Fix mobile load speed with the dev team</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+    <div class="measure">
+      <h3>How I’d know it worked</h3>
+      <p>Rankings for the 13 tracked searches, clicks and click-through rate in Google Search Console, and organic revenue by landing page in Google Analytics, compared every four weeks.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h2>How this was made</h2>
+      <p>I read victrola.com’s sitemap (1,291 products, 214 collections, 454 articles), audited 20 key pages, checked who ranks for 13 searches, collected Google autocomplete ideas and pulled PageSpeed Insights field data. All of it is public data and free tools, checked on November 24, 2026.</p>
+      <p>There was no Search Console or paid-tool access, so there are no traffic or volume numbers. With access, week one would be spent confirming these findings with real data.</p>
+    </div>
+    <div>
+      <h2>The fine print</h2>
+      <p>An independent portfolio project. It isn’t affiliated with or endorsed by Victrola or Power Digital. Victrola is a trademark of its owner. It was chosen because it appears in Power Digital’s published case studies.</p>
+      <p class="sig">Made by <span class="you">Ana Laura Nascimento</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- now playing widget -->
+<button class="nowplaying" id="nowPlaying" type="button" aria-haspopup="true" aria-expanded="false">
+  <span class="np-disc" aria-hidden="true"></span>
+  <span class="np-text"><small>Now playing</small><span id="npTrack">Intro</span></span>
+</button>
+<div class="np-menu" id="npMenu" hidden></div>
+
+<script src="app.js?v=8"></script>
+</body>
+</html>
